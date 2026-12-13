@@ -1,0 +1,18 @@
+{
+  "version": "research5-v1", "allowed_folds": ["F1", "F2"],
+  "base_runs": {"F1": "full-F1-v2", "F2": "full-F2-v1"},
+  "research4_runs": {"F1": "g4-F1-v1", "F2": "g4-F2-v1"},
+  "epsilon": 0.000001, "num_threads": 4, "seed": 20261117,
+  "middle_days_before_C": 7, "queue_start_days_before_C": 24,
+  "queue_end_days_before_C": 21, "refresh_days": 1,
+  "min_fit_count": 50000, "min_calibration_count": 1000,
+  "model_min_provider_count": 100,
+  "tail": {"provider": "LSP_0004", "quantile": 0.97, "severe_hours": 24,
+    "min_count": 1000, "min_dates": 3, "shrink": 1000, "clip_hours": 48},
+  "calibration": {"min_count":100,"shrink_strength":1000,"coarse_radius":240,"coarse_step":12,"coarse_passes":2,"fine_radius":12,"fine_step":1,"fine_passes":2,"final_radius":1,"final_step":0.25,"starts":["shrunk_quantile","zero"]},
+  "smoke_per_day_provider": 400,
+  "max_new_candidates": 12,
+  "strategies": ["B_raw","B_old","M_raw","M_old","C_raw","C_old","B_fresh","M_fresh","C_fresh","C_fixed","B_old_tail","C_old_tail","C_fresh_tail"],
+  "references": ["B_raw","B_old","C_raw","C_old"],
+  "gates": {"max_A_increase":10,"max_severe_increase":0.01,"max_ontime_decrease":0.01}
+}

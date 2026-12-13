@@ -1,0 +1,22 @@
+{
+  "version": "v3-replacement-1",
+  "folds": ["F1", "F2"],
+  "tier": "E2",
+  "smooth_mode": "stratified",
+  "target_transform": "blend",
+  "provider_gamma": 0.30,
+  "drift_scale": 0.85,
+  "max_rounds": 400,
+  "calibration_days_before_cutoff": [20, 16, 12],
+  "model_threads": 8,
+  "cache_threads": 8,
+  "train_exclude_pay_dates": ["2026-08-31"],
+  "baseline_runs": {"F1": "g5-F1-v1", "F2": "g5-F2-v1"},
+  "gates": {
+    "max_fold_a_increase": 10,
+    "max_provider_severe_increase": 0.01,
+    "max_provider_ontime_decrease": 0.01,
+    "comparison_epsilon": 1e-8
+  },
+  "tie_order": ["C_old_tail", "EXACT", "LAGRANG_V3"]
+}

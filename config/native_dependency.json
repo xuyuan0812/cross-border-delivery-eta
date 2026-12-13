@@ -1,0 +1,7 @@
+{
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-openmp-15.0.5-h7cfbb63_0.tar.bz2",
+  "archive_sha256": "df8d545338b3a895d5d010aa1d672d484006b4f3f406ff5146b18f51f3acd0ea",
+  "library_sha256": "927bc0eb282a96c2dc8600c52f3eabb8a641eca09967fceff33ae25db6b63e2c",
+  "version": "15.0.5",
+  "scope": ".venv/native"
+}

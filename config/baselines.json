@@ -1,0 +1,14 @@
+{
+  "protocol_version": "baseline-v1",
+  "seed": 20261116,
+  "num_threads": 4,
+  "epsilon": 0.000001,
+  "candidates": [{"num_leaves":31,"min_data_in_leaf":500},{"num_leaves":63,"min_data_in_leaf":2000}],
+  "learning_rate": 0.05,
+  "max_rounds": 300,
+  "early_stopping_rounds": 30,
+  "max_bin": 127,
+  "calibration": {"min_count":100,"shrink_strength":1000,"coarse_radius":240,"coarse_step":12,"coarse_passes":2,"fine_radius":12,"fine_step":1,"fine_passes":2,"final_radius":1,"final_step":0.25,"starts":["shrunk_quantile","zero"]},
+  "smoke": {"per_day_provider":30,"max_rounds":8},
+  "allowed_folds":["F1","F2"]
+}

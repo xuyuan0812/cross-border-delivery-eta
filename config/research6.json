@@ -1,0 +1,12 @@
+{
+  "version": "research6-locked-v1",
+  "fold": "F3",
+  "strategies": ["C_old", "C_old_tail"],
+  "frozen_commit": "c328f1d12c54c120497ef186faa640d897db451d",
+  "candidate_freeze": "reports/research5/candidate_freeze.json",
+  "protocol": "docs/06_F3独立验收协议.md",
+  "expected_times": {"I":"2026-08-18 00:00:00","J":"2026-08-21 00:00:00","B":"2026-08-26 00:00:00","K":"2026-09-04 00:00:00","C":"2026-09-11 00:00:00","E":"2026-09-21 00:00:00"},
+  "expected_outer_n": 989596,
+  "tail_target": 0.03,
+  "authorization": "User sixth-goal authorization: one locked F3 comparison only; no tuning, final full-label retrain, official test prediction or submission"
+}
